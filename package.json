@@ -1,0 +1,16 @@
+{
+  "name": "bestwayhome",
+  "version": "1.0.0",
+  "main": "index.js",
+  "type": "module",
+  "description": "CLI that compares driving routes and finds the best way home.",
+  "author": "ErlantzCalvo",
+  "license": "MIT",
+  "engines": { "node": ">=20.6" },
+  "scripts": {
+    "start": "node --env-file=.env index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "",
+  "license": "ISC"
+}
